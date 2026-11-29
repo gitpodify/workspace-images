@@ -1,11 +1,55 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "commitizen@4.2.4": {
-      "last_modified": "2022-01-01T22:37:24Z",
-      "resolved": "github:NixOS/nixpkgs/0fd74961da9fe2640ad2fbd960c3af08246e6749#commitizen",
+    "commitizen@4.19.4": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#commitizen",
       "source": "devbox-search",
-      "version": "4.2.4"
+      "version": "4.19.4",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/qv0lbby2vn31ak905nr69cg419ff82j8-commitizen-4.19.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/s053kn7zzyyrfzja90h0ydxc8mkhkjhf-commitizen-4.19.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/qv0lbby2vn31ak905nr69cg419ff82j8-commitizen-4.19.4"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/b3bv7w5haq2z43989rhng31qnwgcvl2z-commitizen-4.19.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/swqbk3qlwivzzrr3jqs14lx9hprcw5c5-commitizen-4.19.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/b3bv7w5haq2z43989rhng31qnwgcvl2z-commitizen-4.19.4"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wylcddxzirs20f5qdkg3llyzl36zckzl-commitizen-4.19.4",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/prf1l7l9i2zvc8srwylndh3xc0zwm0k3-commitizen-4.19.4-dist"
+            }
+          ],
+          "store_path": "/nix/store/wylcddxzirs20f5qdkg3llyzl36zckzl-commitizen-4.19.4"
+        }
+      }
     },
     "github-cli@latest": {
       "last_modified": "2023-05-14T19:13:12Z",
@@ -21,6 +65,7 @@
     },
     "nodejs@18": {
       "last_modified": "2023-06-30T04:44:22Z",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/3c614fbc76fc152f3e1bc4b2263da6d90adf80fb#nodejs_18",
       "source": "devbox-search",
       "version": "18.16.1"
