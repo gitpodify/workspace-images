@@ -21,6 +21,7 @@
     },
     "nodejs@18": {
       "last_modified": "2023-06-30T04:44:22Z",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/3c614fbc76fc152f3e1bc4b2263da6d90adf80fb#nodejs_18",
       "source": "devbox-search",
       "version": "18.16.1"
@@ -37,11 +38,43 @@
       "source": "devbox-search",
       "version": "0.9.0"
     },
-    "shfmt@latest": {
-      "last_modified": "2023-08-08T03:07:33Z",
-      "resolved": "github:NixOS/nixpkgs/844ffa82bbe2a2779c86ab3a72ff1b4176cec467#shfmt",
+    "shfmt@3.15.0": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#shfmt",
       "source": "devbox-search",
-      "version": "3.7.0"
+      "version": "3.15.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/rmxsc188y1n0aknwynpjzqj9z1rapbqp-shfmt-3.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/rmxsc188y1n0aknwynpjzqj9z1rapbqp-shfmt-3.15.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wc218z7lqk2aafda4ciszpwkrkh8vj0i-shfmt-3.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wc218z7lqk2aafda4ciszpwkrkh8vj0i-shfmt-3.15.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4apsqhmsvc510afa8wg0dnqjzxzpid0b-shfmt-3.15.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4apsqhmsvc510afa8wg0dnqjzxzpid0b-shfmt-3.15.0"
+        }
+      }
     }
   }
 }
